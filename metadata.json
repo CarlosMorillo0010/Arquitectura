@@ -1,0 +1,7 @@
+{
+  "name": "ArchiLux - Modern Home Design & Buying",
+  "description": "A premium, elegant architectural and home buying platform inspired by modern design principles, featuring an AI-driven home assistant and interactive design tools.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
